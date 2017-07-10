@@ -42,7 +42,7 @@ Once you are done with this journey you will know how to:
 
 # Flow
 
-![](https://github.com/IBM/watson-discovery-news/blob/master/doc/source/images/architecture.png)
+![](https://github.com/IBM/watson-discovery-analyze-data-breaches/blob/master/doc/source/images/architecture.png)
 
 1. The cyber breach json files are added to the Discovery collection.
 2. The user interacts with the backend server via the app UI. The frontend app UI uses React to render search results and can reuse all of the views that are used by the backend for server side rendering. The frontend is using watson-react-components and is responsive.
