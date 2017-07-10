@@ -1,10 +1,10 @@
 # Short Name
 
-Create a cognitive search Node.js app with Watson Discovery
+Use the Watson Discovery Service to analyze cyber security breaches
 
 # Short Description
 
-Create a cognitive Node.js web app that allows a user to search the latest news and view trending issues with Watson Discovery News.
+Create a cognitive Node.js web app that allows a user to extract insights about data they have uploaded and enriched to the Watson Discovery service.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-Built for developers familiar with JavaScript and Node.js that are interested in making a web UI with cognitive abilities. This journey makes use of the Watson Node.js SDK to search and view trending news via Watson Discovery. We also include tutorials on how to extend Discovery to fit other needs, such as integrating with Slack.
+Built for developers familiar with JavaScript and Node.js that are interested in making a web UI with cognitive abilities. This journey makes use of the Watson Node.js SDK to search your data via Watson Discovery. We also include tutorials on how to enrich data before uploading it over to Watson Discovery.
 
 # Authors
 
@@ -20,7 +20,7 @@ By Ankur Patel and Rich Hagarty
 
 # Code
 
-* https://github.com/IBM/watson-discovery-news/
+* https://github.com/IBM/watson-discovery-analyze-data-breaches/
 
 # Demo
 
@@ -28,37 +28,26 @@ By Ankur Patel and Rich Hagarty
 
 # Video
 
-* https://github.com/IBM/watson-discovery-news/blob/master/doc/watson-discovery-video.mp4
+* TBD
 
 # Overview
 
-In this developer journey, we will build a Node.js web application that will use the Watson Discovery Service to access Watson Discovery News.
+In this developer journey you will upload your own data into the Watson Discovery Service. Then you'll configure a web application so that it can query the data collection you created. The web app allows you to explore that data.
 
-Watson Discovery News is a default data collection that is associated with the Watson Discovery Service. It is a dataset of primarily English language news sources that is updated continuously, with approximately 300,000 new articles and blogs added daily.
+Once you are done with this journey you will know how to:
 
-This journey will demonstrate two use cases for accessing Watson Discovery News:
-
-Trending Topics in the News - Identify popular topics over the past 24 hours. Topics can be general, or for a specific industry or category.
-
-Search - Query for the most relevant new articles about a specific topic or subject. Results will include enrichment data, such as article summary text and sentiment analysis.
-
-When the reader has completed this journey, they will understand how to:
-
- * Create a web app that using Watson Discovery and Node.js
- * Learn basic Watson Discovery features, like how to search and find trending results.
- * Build a RSS News Feed generator to push Trending Topic news to your favorite RSS reader.
- * Build a SlackBot to access the Search feature from Slack.
+* Build and run a Node.js API server with a HTML frontend written in React
+* Configure Watson Discovery to build and enrich private data collections
+* Use Watson Discovery to query and analyze data
 
 # Flow
 
 ![](https://github.com/IBM/watson-discovery-news/blob/master/doc/source/images/architecture.png)
 
-1. The user interacts with the Watson Discovery News Server via the app UI.
-2. User input is processed and routed to the Watson Discovery News Server.
-3. The Watson Discovery News Server sends user requests to the Watson Discovery Service.
-4. The Watson Discovery Service queries the Watson News Collection.
-5. The Watson Discovery Service seeds news articles to the RSS Reader.
-6. The Watson Discovery Service responds to Slack search requests.
+1. The cyber breach json files are added to the Discovery collection.
+2. The user interacts with the backend server via the app UI. The frontend app UI uses React to render search results and can reuse all of the views that are used by the backend for server side rendering. The frontend is using watson-react-components and is responsive.
+3. User input is processed and routed to the backend server, which is responsible for server side rendering of the views to be displayed on the browser. The backend server is written using express and uses express-react-views engine to render views written using React.
+4. The backend server sends user requests to the Watson Discovery Service. It acts as a proxy server, forwarding queries from the frontend to the Watson Discovery Service API while keeping sensitive API keys concealed from the user.
 
 # Included components
 
@@ -71,11 +60,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog(s)
 
- * Blog #1 (View Trending Topics via API): https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.md
-   * Video for Blog #1: https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.mp4
- * Blog #2 (Node.js, Promises and Callbacks): https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.md
-   * Video for Blog #2: https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.mp4
- * Blog #3 (Integrate with Slack): https://github.com/IBM/watson-discovery-news/blob/master/doc/slack-bot-integration.md
+* https://github.com/IBM/watson-discovery-analyze-data-breaches/blob/master/doc/index.md
 
 # Links
 
