@@ -16,7 +16,7 @@ Built for developers familiar with JavaScript and Node.js that are interested in
 
 # Authors
 
-By Ankur Patel and Rich Hagarty
+By [Drew Neil](https://github.com/nelstrom) and Rich Hagarty
 
 # Code
 
