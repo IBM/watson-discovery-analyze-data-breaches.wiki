@@ -60,7 +60,7 @@ Once you are done with this journey you will know how to:
 
 # Blog(s)
 
-* https://github.com/IBM/watson-discovery-analyze-data-breaches/blob/master/doc/index.md
+* http://developer.ibm.com/code/?p=18205&preview=1&_ppp=8a6678b00c
 
 # Links
 
