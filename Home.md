@@ -28,7 +28,7 @@ By [Drew Neil](https://github.com/nelstrom) and Rich Hagarty
 
 # Video
 
-* TBD
+* https://www.youtube.com/watch?v=zAu9tHefdDc
 
 # Overview
 
